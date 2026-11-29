@@ -1,118 +1,68 @@
 # F&B Sales Analysis
 
-## Business Background
+![F&B Sales Dashboard](dashboard.png)
 
-The dataset represents sales transactions from an anonymized Indonesian F&B business with multiple outlets in Surabaya, East Java.
+Sales analysis of an anonymized Indonesian F&B business with three outlets in Surabaya, East Java. The project covers 53,820 transactions from January to September 2025. Data was cleaned and analyzed in MySQL and presented in an interactive Excel dashboard.
 
-The business records daily transaction data, including sales amount, products purchased, payment methods, outlet information, and loyalty card usage. The dataset covers transactions from January to September 2025 across three outlets.
+## Key Findings
 
-This project uses the available transaction data to examine sales patterns and identify areas that may provide useful insights for business decision-making.
+- **Overall:** Rp1.18 billion in revenue from 53,820 orders and 61,973 items sold. Average order value (AOV) is about Rp22.7K.
+- **Trend:** Revenue peaked in June (Rp164.7M) and was lowest in April (Rp99.3M), 28% below March. After June it declined every month, reaching Rp121.6M in September.
+- **Peak hours:** Evening hours (17:00–22:00) generate about Rp85–88M each, roughly 20–25% more than midday hours (about Rp70M). The quietest hours are 07:00–08:00 (about Rp51M).
+- **Products and categories:** Coffee is the largest category at 36% of revenue, followed by Menu Gedhe (26%), Other (17%), Tea (13%) and Snacks (7%). The top 5 products are all coffee drinks. Add-ons account for only 1% of revenue.
+- **Outlets:** [Which outlet earns the most, its share of revenue, and how the other outlets compare]
+- **Payment methods:** [Most used method and how AOV differs between methods]
+- **Loyalty cards:** [Share of loyalty transactions and what the zero-value records mean]
 
-## Business Problem
+## Recommendations
 
-The business needs to better understand its sales performance and customer transaction patterns across different outlets, products, payment methods, and time periods.
-
-Without a clear view of these patterns, it can be difficult to identify which areas contribute most to sales and when transaction activity is highest.
-
-This analysis aims to provide a data-driven view of the business's sales performance and uncover patterns that can support further business decision-making.
-
-## Project Objectives
-
-- Analyze key sales KPIs, including **Revenue, Order Volume, AOV (Average Order Value), and Items Sold**.
-- Analyze sales trends and performance across different time periods.
-- Compare **Revenue, Order Volume, and AOV** across different outlets.
-- Identify top-performing products and categories based on sales volume.
-- Understand payment method patterns and peak transaction hours.
-- Examine loyalty card transaction patterns.
-- Generate data-driven insights that can support business decision-making.
-
-## Business Questions
-
-1. What are the overall **Revenue, Order Volume, AOV, and Items Sold** during the analysis period?
-2. How do **Revenue, Order Volume, and AOV** change over time?
-3. How do **Revenue, Order Volume, and AOV** differ across outlets, and what contributes to the differences in outlet performance?
-4. Which **products and categories** contribute the most to overall sales volume and product value?
-5. Which **payment methods** are most frequently used, and how does **AOV** differ across payment methods?
-6. What are the **peak transaction hours**, and how does transaction activity vary throughout the day?
-7. What patterns can be observed in **loyalty card transactions**, particularly in terms of transaction volume and recorded sales value?
-
-## Data Source
-
-This project uses the **[Anonymous Transactional Dataset](https://data.mendeley.com/datasets/kcgf45y24m/2)**, publicly available on Mendeley Data.
-
-The dataset originates from an anonymized food and beverage (F&B) micro, small, and medium-sized enterprise (MSME) operating multiple outlets in Surabaya, East Java, Indonesia. The original records were collected through the business's Point-of-Sale (POS) system between January and September 2025.
-
-The dataset consists of two CSV files:
-
-| Dataset | Description | Records |
-|---|---|---:|
-| Transactions | Transaction dates, times, outlets, sales amounts, purchased items, and payment information | 53,820 |
-| Products | Product names, variants, categories, prices, and descriptions | 96 |
-
-**Source:** [Mendeley Data — Anonymous Transactional Dataset, Version 2](https://data.mendeley.com/datasets/kcgf45y24m/2)
-
-This project focuses on sales performance analysis using MySQL, with additional data preparation and transformation to support product-level and category-level analysis.
-
-## Tools & Technologies
-
-- **MySQL** — Data cleaning, transformation, and analysis
-- **MySQL Workbench** — SQL development and database management
-- **Git & GitHub** — Version control and project documentation# F&B Sales Analysis
+1. **Staff and stock for the evening.** Revenue is highest from 17:00 to 22:00, so scheduling and preparation should focus on those hours.
+2. **Promote add-ons at checkout.** They are only 1% of revenue, which leaves room to grow average order value.
+3. **Investigate the April dip and the decline after June.** The April drop may be related to the Lebaran holiday period, but this needs validation. Planning promotions ahead of similar periods could soften the effect.
+4. [Recommendation based on the outlet, payment or loyalty findings]
 
 ## Business Background
 
-The dataset represents sales transactions from an anonymized Indonesian F&B business with multiple outlets in Surabaya, East Java.
-
-The business records daily transaction data, including sales amount, products purchased, payment methods, outlet information, and loyalty card usage. The dataset covers transactions from January to September 2025 across three outlets.
-
-This project uses the available transaction data to examine sales patterns and identify areas that may provide useful insights for business decision-making.
-
-## Business Problem
-
-The business needs to better understand its sales performance and customer transaction patterns across different outlets, products, payment methods, and time periods.
-
-Without a clear view of these patterns, it can be difficult to identify which areas contribute most to sales and when transaction activity is highest.
-
-This analysis aims to provide a data-driven view of the business's sales performance and uncover patterns that can support further business decision-making.
-
-## Project Objectives
-
-- Analyze key sales KPIs, including **Revenue, Order Volume, AOV (Average Order Value), and Items Sold**.
-- Analyze sales trends and performance across different time periods.
-- Compare **Revenue, Order Volume, and AOV** across different outlets.
-- Identify top-performing products and categories based on sales volume.
-- Understand payment method patterns and peak transaction hours.
-- Examine loyalty card transaction patterns.
-- Generate data-driven insights that can support business decision-making.
+The business records daily transactions, including sales amount, products purchased, payment method, outlet and loyalty card usage. It needs a clearer view of which products, outlets and time periods drive sales, and when activity is highest. This analysis provides that view to support business decisions.
 
 ## Business Questions
 
-1. What are the overall **Revenue, Order Volume, AOV, and Items Sold** during the analysis period?
-2. How do **Revenue, Order Volume, and AOV** change over time?
-3. How do **Revenue, Order Volume, and AOV** differ across outlets, and what contributes to the differences in outlet performance?
-4. Which **products and categories** contribute the most to overall sales volume and product value?
-5. Which **payment methods** are most frequently used, and how does **AOV** differ across payment methods?
-6. What are the **peak transaction hours**, and how does transaction activity vary throughout the day?
-7. What patterns can be observed in **loyalty card transactions**, particularly in terms of transaction volume and recorded sales value?
+1. What are the overall revenue, order volume, AOV and items sold?
+2. How do these metrics change over time?
+3. How do they differ across outlets, and what explains the differences?
+4. Which products and categories contribute the most to sales?
+5. Which payment methods are used most, and how does AOV differ between them?
+6. What are the peak transaction hours?
+7. What patterns appear in loyalty card transactions?
 
 ## Dataset
 
-The dataset contains transaction and product information from an anonymized Indonesian F&B business in Surabaya, East Java.
+| | |
+|---|---|
+| Transactions | 53,820 records with 11 attributes (amount, date, time, outlet, payment method, items, loyalty card usage) |
+| Products | 96 products (name, variant, category, price, description) |
+| Outlets | 3 |
+| Period | January to September 2025 |
 
-### Transactions
-- **53,820 transactions**
-- **3 outlets**
-- **January–September 2025**
-- 11 transaction-level attributes, including sales amount, date, time, outlet, payment method, items purchased, and loyalty card usage.
+The transaction and product tables were combined during data preparation to allow product- and category-level analysis.
 
-### Products
-- **96 products**
-- Product-level information including product name, variant, category, price, and description.
+## Approach
 
-The transaction and product datasets were combined during the data preparation stage to enable product- and category-level analysis.
+1. Cleaned and validated the transaction data in MySQL.
+2. Joined transactions with product information.
+3. Calculated revenue, orders, items sold and AOV by month, outlet, product, category, payment method and hour.
+4. Built an interactive Excel dashboard with slicers for outlet, month, hour, payment method, loyalty status and category.
 
-## Tools & Technologies
+**Metric note:** [Explain how AOV is calculated, for example whether zero-value loyalty transactions are excluded]
 
-- **MySQL** — Data cleaning, transformation, and analysis
-- **MySQL Workbench** — SQL development and database management
-- **Git & GitHub** — Version control and project documentation
+## Repository
+
+- `dashboard.png`: screenshot of the dashboard
+- [`sql/`: cleaning and analysis queries]
+- [`fnb-sales-dashboard.xlsx`: Excel dashboard]
+
+## Tools
+
+- **MySQL and MySQL Workbench:** data cleaning, transformation and analysis
+- **Excel:** pivot tables, slicers and dashboard
+- **Git and GitHub:** version control and documentation
