@@ -1,6 +1,6 @@
 # F&B Sales Analysis
 
-![F&B Sales Dashboard](dashboard.png)
+![F&B Sales Dashboard](images/dashboard.png)
 
 Sales analysis of an anonymized Indonesian F&B business with three outlets in Surabaya, East Java. The project covers 53,820 transactions from January to September 2025. Data was cleaned and analyzed in MySQL and presented in an interactive Excel dashboard.
 
